@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18251e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Family Wordle">
+  <title>Family Wordle</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./words.js"></script>
+  <script defer src="./qrcode.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <button class="icon-button" id="help-button" aria-label="How to play">?</button>
+    <div><h1>FAMILY <span>WORDLE</span></h1><p id="puzzle-label">Loading puzzle…</p></div>
+    <button class="icon-button" id="settings-button" aria-label="Settings">⚙</button>
+  </header>
+  <div id="install-banner" class="install-banner" hidden>
+    <div><strong>Install on your phone</strong><small>Play together, right from your home screen.</small></div>
+    <button id="install-info">How</button><button id="dismiss-install" aria-label="Dismiss install banner">×</button>
+  </div>
+  <div class="game-meta"><span id="player-label">Welcome!</span><span id="timer" aria-label="Elapsed time">0:00</span></div>
+  <section class="board-wrap" aria-label="Game board">
+    <div id="board" class="board"></div>
+  </section>
+  <p id="game-message" class="game-message" role="status" aria-live="polite"></p>
+  <div id="keyboard" class="keyboard" aria-label="On-screen keyboard"></div>
+  <nav class="bottom-nav" aria-label="Game navigation">
+    <button id="stats-button">▥ <span>Stats</span></button>
+    <button id="leaderboard-button">♛ <span>Family</span></button>
+    <button id="trophies-button">★ <span>Trophies</span></button>
+    <button id="invite-button">↗ <span>Invite</span></button>
+  </nav>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="modal">
+  <div class="modal-header"><h2 id="modal-title"></h2><button id="close-modal" class="icon-button" aria-label="Close">×</button></div>
+  <div id="modal-content" class="modal-content"></div>
+</dialog>
+</body>
+</html>
