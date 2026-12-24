@@ -1,6 +1,6 @@
 // Leave both values blank for local-only play. The anon key is public; never put a service-role key here.
 const SUPABASE_URL = 'https://czgozyhjabsgdrntoibs.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_secret_2pClVNzcM-E6y5tRA_MPmA_vksjgET0';
+const SUPABASE_ANON_KEY = 'sb_publishable_0FJYhP47FIDsvrsDt5Zstg_qlCUYjkM';
 // Convenience gate only, not a secret or database access control. See README.
 const FAMILY_PIN = '';
 
